@@ -91,7 +91,7 @@ const FAQSection = () => {
         {faqItems.map((item) => (
           <motion.div
             key={item.id}
-            className="bg-[#111111] rounded-xl overflow-hidden border border-[#333333] hover:border-[#FD5A1E] transition-all"
+            className="bg-[#111111] rounded-xl overflow-hidden border border-[#333333] hover:border-[#FD5A1E] transition-colors"
             variants={itemVariants}
           >
             {/* Question */}

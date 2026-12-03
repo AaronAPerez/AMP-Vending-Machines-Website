@@ -174,7 +174,7 @@ const MachineDetailPage = () => {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: index * 0.1 }}
-                  className="bg-[#000000] rounded-xl p-4 sm:p-6 border border-[#333333] hover:border-[#FD5A1E]/50 transition-all"
+                  className="bg-[#000000] rounded-xl p-4 sm:p-6 border border-[#333333] hover:border-[#FD5A1E]/50 transition-colors"
                 >
                   <h3 className="text-base sm:text-lg font-bold text-[#F5F5F5] mb-2 flex items-center">
                     <span className="w-2 h-2 bg-[#FD5A1E] rounded-full mr-2 sm:mr-3"></span>
