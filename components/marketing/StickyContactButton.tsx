@@ -235,7 +235,7 @@ export const StickyContactButton: React.FC = () => {
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0 }}
             onClick={() => setShowOptions(!showOptions)}
-            className={`fixed bottom-6 right-4 sm:right-8 z-[70] w-16 h-16 rounded-full shadow-2xl flex items-center justify-center transition-all ${
+            className={`fixed bottom-6 right-4 sm:right-8 z-[70] w-16 h-16 rounded-full shadow-2xl flex items-center justify-center transition-colors ${
               showOptions
                 ? 'bg-red-600 hover:bg-red-700'
                 : 'bg-[#FD5A1E] hover:bg-[#ff7040]'

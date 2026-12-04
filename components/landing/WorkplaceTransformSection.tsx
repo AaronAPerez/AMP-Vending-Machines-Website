@@ -177,7 +177,7 @@ const PremiumFeature: React.FC<PremiumFeatureProps> = ({
       transition={{ duration: 0.6, delay, ease: 'easeOut' }}
       className={`
         flex items-start space-x-4 p-4 rounded-lg 
-        hover:bg-[#FD5A1E]/5 transition-all duration-300 group
+        hover:bg-[#FD5A1E]/5 transition-[color,background-color,border-color,box-shadow] duration-300 group
         focus-within:bg-[#FD5A1E]/5 focus-within:ring-2 focus-within:ring-[#FD5A1E]/30
         ${variant === 'compact' ? 'p-3 space-x-3' : ''}
       `}
@@ -236,7 +236,7 @@ const ServiceBenefit: React.FC<ServiceBenefitProps> = ({
       initial={{ opacity: 0, y: 20 }}
       animate={isInView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.6, delay, ease: 'easeOut' }}
-      className="bg-[#111111] rounded-xl border border-[#333333] p-6 hover:border-[#FD5A1E] transition-all duration-300 group"
+      className="bg-[#111111] rounded-xl border border-[#333333] p-6 hover:border-[#FD5A1E] transition-colors duration-300 group"
       role="article"
       aria-label={benefit.title}
     >
@@ -273,7 +273,7 @@ const MachineCard: React.FC<MachineCardProps> = ({
       className={`
         relative bg-gradient-to-br from-[#1a1a1a] to-[#0d0d0d] 
         rounded-2xl border border-[#333333] overflow-hidden
-        hover:border-[#FD5A1E] transition-all duration-300
+        hover:border-[#FD5A1E] transition-colors duration-300
         ${variant === 'premium' ? 'ring-2 ring-[#FD5A1E]/20' : ''}
       `}
       initial={{ opacity: 0, scale: 0.95 }}
